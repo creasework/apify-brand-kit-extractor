@@ -28,3 +28,9 @@ Enrich any list of **company domains or B2B emails** (`stripe.com`, `ceo@linear.
 ```
 
 Powered by [Shotmint Brand API](https://shotmint.creasework.com/brand-api).
+
+## Trademarks & Responsible Use
+
+- This Actor extracts publicly accessible technical metadata (HTML/Open Graph tags, CSS color values, font families, and public links) on demand for domains supplied by the user. When a business email is supplied, only the domain portion is analyzed; email addresses are never stored.
+- All company names, logos, and trademarks belong exclusively to their respective owners. This Actor does not grant any license to third-party trademarks.
+- Users are solely responsible for ensuring their downstream use of extracted assets complies with applicable trademark, copyright, privacy laws, and third-party terms of service.
