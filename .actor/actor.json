@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "brand-logo-color-font-extractor",
+  "title": "Brand Logo, Color Palette & Font Extractor",
+  "description": "Extract company SVG/PNG logos, brand color palettes, typography/fonts, descriptions & social links from any domain or business email in batch.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

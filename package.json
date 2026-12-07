@@ -1,0 +1,15 @@
+{
+  "name": "apify-brand-kit-extractor",
+  "version": "1.0.0",
+  "description": "Extract company SVG/PNG logos, brand color palettes, typography/fonts, descriptions & social links from any domain or business email in batch.",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT"
+}

@@ -1,0 +1,91 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string",
+        "title": "Domain"
+      },
+      "name": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "title": "Brand Name"
+      },
+      "logo": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "title": "Primary Logo URL"
+      },
+      "colors": {
+        "type": "array",
+        "title": "Brand Colors"
+      },
+      "fonts": {
+        "type": "array",
+        "title": "Fonts"
+      },
+      "socials": {
+        "type": "object",
+        "title": "Social Links"
+      },
+      "raw": {
+        "type": "object",
+        "title": "Full Brand Payload"
+      }
+    },
+    "required": [
+      "domain",
+      "raw"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "name",
+          "logo",
+          "colors",
+          "fonts",
+          "socials"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "name": {
+            "label": "Brand Name",
+            "format": "text"
+          },
+          "logo": {
+            "label": "Logo URL",
+            "format": "link"
+          },
+          "colors": {
+            "label": "Colors",
+            "format": "array"
+          },
+          "fonts": {
+            "label": "Fonts",
+            "format": "array"
+          },
+          "socials": {
+            "label": "Socials",
+            "format": "object"
+          }
+        }
+      }
+    }
+  }
+}

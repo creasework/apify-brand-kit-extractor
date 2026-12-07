@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Brand Kit Output",
+  "description": "Structured brand identity dataset (logos, colors, fonts, socials) per domain.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Brand Kits Overview",
+      "description": "Extracted brand logos, colors, fonts, and social links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

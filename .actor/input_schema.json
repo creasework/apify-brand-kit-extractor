@@ -1,0 +1,26 @@
+{
+  "title": "Brand Kit Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Domains or Company Emails",
+      "type": "array",
+      "description": "List of domains (e.g. stripe.com, linear.app) or business emails (e.g. hello@vercel.com) to enrich.",
+      "editor": "stringList",
+      "default": [
+        "example.com"
+      ]
+    },
+    "shotmintApiKey": {
+      "title": "Custom Shotmint API Key (optional)",
+      "type": "string",
+      "description": "Leave blank to use built-in credits automatically.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "domains"
+  ]
+}
